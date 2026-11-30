@@ -157,12 +157,6 @@ export function Kontakt() {
               >
                 {status === "loading" ? "Senden…" : "Nachricht senden"}
               </button>
-              {accessKey && (
-                <p className="text-xs text-ink-muted">
-                  Deine Angaben werden über den Dienst Web3Forms (Server in den USA) an uns
-                  übermittelt. Mehr dazu in der Datenschutzerklärung.
-                </p>
-              )}
               {!accessKey && (
                 <p className="text-xs text-ink-muted">
                   Beim Absenden öffnet sich dein E-Mail-Programm mit einer vorbereiteten Nachricht.
