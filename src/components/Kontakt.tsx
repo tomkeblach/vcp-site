@@ -92,6 +92,15 @@ export function Kontakt() {
             </div>
           ) : (
             <form onSubmit={onSubmit} className="bg-sand grid gap-4 rounded-2xl p-6 md:p-8">
+              {/* Honeypot gegen Spam-Bots: für Menschen unsichtbar, Web3Forms verwirft ausgefüllte Anfragen */}
+              <input
+                type="checkbox"
+                name="botcheck"
+                className="hidden"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+              />
               <label className="grid gap-1.5">
                 <span className="text-sm font-bold text-green">Name</span>
                 <input
