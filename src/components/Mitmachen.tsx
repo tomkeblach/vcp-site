@@ -15,9 +15,10 @@ export function Mitmachen() {
             Einfach reinschnuppern
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-ink-muted">
-            Du oder dein Kind wollt Pfadfinder*in werden? Schreib uns – wir finden eine passende
-            Gruppe und laden euch zur Schnupperstunde ein. Als Mitglied seid ihr versichert, könnt
-            an Angeboten im Verband teilnehmen und gehört zur weltweiten Pfadfinder-Bewegung.
+            Dein Kind möchte Pfadfinden ausprobieren? Schreib uns einfach. Wir suchen eine passende
+            Gruppe und laden euch zu einer Schnupperstunde ein. Wer danach Mitglied wird, ist bei
+            allen Aktionen versichert, kann an Angeboten des ganzen Verbands teilnehmen und gehört
+            zur weltweiten Pfadfinderbewegung.
           </p>
           <img
             src="/images/reinschnuppern.jpg"
@@ -52,7 +53,22 @@ export function Mitmachen() {
                         transition={{ duration: 0.28 }}
                         className="overflow-hidden"
                       >
-                        <p className="pb-5 text-base leading-relaxed text-ink-muted">{f.a}</p>
+                        <p className="pb-5 text-base leading-relaxed text-ink-muted">
+                          {f.a}
+                          {"link" in f && f.link && (
+                            <>
+                              {" "}
+                              <a
+                                href={f.link.href}
+                                target="_blank"
+                                rel="noreferrer"
+                                className="font-bold text-green underline underline-offset-4 hover:text-gold"
+                              >
+                                {f.link.label}
+                              </a>
+                            </>
+                          )}
+                        </p>
                       </motion.div>
                     )}
                   </AnimatePresence>

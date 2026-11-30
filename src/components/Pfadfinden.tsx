@@ -1,8 +1,8 @@
 import { Reveal } from "./Reveal";
 
 const points = [
-  "mit Freund*innen lachen, spielen, unterwegs sein",
-  "die Natur erkunden und achtsam handeln",
+  "mit Freund*innen spielen, lachen und unterwegs sein",
+  "die Natur entdecken und lernen, sie zu schützen",
   "am Lagerfeuer singen und im Zelt übernachten",
   "Verantwortung übernehmen und gemeinsam entscheiden",
 ];
@@ -17,9 +17,10 @@ export function Pfadfinden() {
             Abenteuer, Gemeinschaft, Verantwortung
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-ink-muted">
-            Pfadfinden ist mehr als ein Hobby – es ist die größte Jugendbewegung der Welt. Kinder und
-            Jugendliche treffen sich in kleinen Gruppen, erleben Natur und Freundschaft und wachsen
-            an Herausforderungen – oft direkt vor der Haustür, manchmal auch auf Fahrten weit weg.
+            Pfadfinden ist mehr als ein Hobby: Es ist die größte Jugendbewegung der Welt. Kinder und
+            Jugendliche treffen sich in kleinen, festen Gruppen, erleben Natur und Freundschaft und
+            wachsen an neuen Herausforderungen. Meistens direkt vor der Haustür, manchmal auch auf
+            Fahrten und Lagern weiter weg.
           </p>
           <ul className="mt-8 space-y-3">
             {points.map((p) => (

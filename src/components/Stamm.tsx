@@ -8,11 +8,17 @@ export function Stamm() {
         <Reveal>
           <p className="text-sm font-bold tracking-[0.18em] text-gold uppercase">Unser Stamm</p>
           <h2 className="mt-3 max-w-2xl text-4xl font-black tracking-tight md:text-5xl">
-            Hasalaha – Pfadfinderarbeit in Haßloch seit 1976
+            Hasalaha – Pfadfinden in Haßloch seit 1976
           </h2>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-sand/85">
-            Etwa 60 aktive Mitglieder in mehreren Gruppen. Wir treffen uns wöchentlich im Paulusheim
-            oder bei schönem Wetter im Wald – aus Haßloch und den Nachbargemeinden.
+            Unser Name ist der älteste bekannte Name von Haßloch: „Hasalaha“, erstmals 773
+            erwähnt, ist Althochdeutsch und bedeutet so viel wie „Bach, der durch Haselgebüsch
+            fließt“.
+          </p>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-sand/85">
+            Bei uns sind rund 60 Kinder, Jugendliche und junge Erwachsene aus Haßloch und den
+            Nachbarorten aktiv. Je nach Alter gehört dein Kind zu einer von drei Altersstufen. Die
+            Gruppen treffen sich einmal pro Woche im Paulusheim, bei schönem Wetter auch im Wald.
           </p>
         </Reveal>
 

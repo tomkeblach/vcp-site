@@ -52,7 +52,8 @@ export function Kontakt() {
             Schreib uns
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-ink-muted">
-            Fragen zu Gruppenstunden, Schnuppern oder Lager? Wir melden uns so schnell wie möglich.
+            Du hast Fragen zu den Gruppenstunden, zum Schnuppern oder zu unseren Lagern? Schreib uns
+            – wir melden uns so schnell wie möglich.
           </p>
           <dl className="mt-8 space-y-4 text-base">
             <div>
@@ -79,8 +80,8 @@ export function Kontakt() {
         <Reveal delay={0.1}>
           {status === "ok" ? (
             <div className="bg-sand flex min-h-72 flex-col justify-center rounded-2xl p-8 md:p-10">
-              <p className="text-2xl font-black text-green">Danke – Nachricht ist raus!</p>
-              <p className="mt-3 text-ink-muted">Wir melden uns bei dir.</p>
+              <p className="text-2xl font-black text-green">Danke für deine Nachricht!</p>
+              <p className="mt-3 text-ink-muted">Wir melden uns so bald wie möglich bei dir.</p>
               <button
                 type="button"
                 className="mt-6 self-start font-bold text-gold underline-offset-4 hover:underline"
@@ -119,7 +120,7 @@ export function Kontakt() {
                 </label>
               </div>
               <label className="grid gap-1.5">
-                <span className="text-sm font-bold text-green">Alter des Kindes (optional)</span>
+                <span className="text-sm font-bold text-green">Alter deines Kindes (optional)</span>
                 <input
                   name="age"
                   className="rounded-xl border border-sand-dark bg-white px-4 py-3 outline-none focus:border-green"
@@ -136,7 +137,8 @@ export function Kontakt() {
               </label>
               {status === "error" && (
                 <p className="text-sm font-bold text-signal">
-                  Senden fehlgeschlagen. Bitte erneut versuchen oder {contactEmail} anschreiben.
+                  Das hat leider nicht geklappt. Bitte versuch es noch einmal oder schreib direkt an{" "}
+                  {contactEmail}.
                 </p>
               )}
               <button
@@ -146,9 +148,15 @@ export function Kontakt() {
               >
                 {status === "loading" ? "Senden…" : "Nachricht senden"}
               </button>
+              {accessKey && (
+                <p className="text-xs text-ink-muted">
+                  Deine Angaben werden über den Dienst Web3Forms (Server in den USA) an uns
+                  übermittelt. Mehr dazu in der Datenschutzerklärung.
+                </p>
+              )}
               {!accessKey && (
                 <p className="text-xs text-ink-muted">
-                  Öffnet dein E-Mail-Programm. Für Direktversand später einen Web3Forms-Key setzen.
+                  Beim Absenden öffnet sich dein E-Mail-Programm mit einer vorbereiteten Nachricht.
                 </p>
               )}
             </form>

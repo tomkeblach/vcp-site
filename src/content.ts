@@ -1,12 +1,12 @@
 export const impressum = `
-Angaben gemäß § 5 TMG
+Angaben gemäß § 5 DDG
 
 VCP Haßloch – Verband Christlicher Pfadfinderinnen und Pfadfinder, Stamm Haßloch
 Martin-Luther-Straße 33
 67454 Haßloch
 
 Vertreten durch die Stammesleitung.
-Inhaltlich verantwortlich gemäß § 55 Abs. 2 RStV: Tomke Blach
+Inhaltlich verantwortlich gemäß § 18 Abs. 2 MStV: Tomke Blach
 
 Kontakt
 E-Mail: hallo@pfadfinder-hassloch.de
@@ -25,6 +25,9 @@ E-Mail: website@vcp-hassloch.de
 Kontaktaufnahme
 Wenn Sie uns per E-Mail oder Kontaktformular schreiben, speichern wir Ihre Angaben zur Bearbeitung der Anfrage. Eine Weitergabe ohne Ihre Einwilligung findet nicht statt. Grundlage: Art. 6 Abs. 1 lit. a bzw. b DSGVO.
 
+Kontaktformular (Web3Forms)
+Für den Versand des Kontaktformulars nutzen wir den Dienst Web3Forms der Firma Web3Creative (Kerala, Indien). Ihre Eingaben (Name, E-Mail, Telefon, Alter des Kindes, Nachricht) sowie technische Daten wie die IP-Adresse werden an Web3Forms übertragen und von dort per E-Mail an uns weitergeleitet. Die Server von Web3Forms stehen nach Angaben des Anbieters in den USA. Dabei werden Daten in ein Land außerhalb der EU übermittelt, für das kein mit der EU vergleichbares Datenschutzniveau garantiert ist. Grundlage: Art. 6 Abs. 1 lit. b DSGVO (Bearbeitung Ihrer Anfrage) bzw. Art. 49 Abs. 1 lit. a DSGVO (Ihre Einwilligung durch Absenden des Formulars). Wenn Sie das nicht möchten, schreiben Sie uns einfach direkt per E-Mail.
+
 Keine Cookies, keine Analyse-Tools
 Diese Website verwendet keine Cookies und keine Tracking-Dienste.
 
@@ -35,31 +38,35 @@ Sie haben Auskunfts-, Berichtigungs- und Löschungsrechte sowie ein Beschwerdere
 export const faqs = [
   {
     q: "Ab welchem Alter kann mein Kind mitmachen?",
-    a: "Wölflinge ab etwa 8 Jahren, Pfadfinder*innen (Sippen) ab 12, Ranger und Rover ab 16. Die Gruppen treffen sich wöchentlich im Paulusheim oder bei schönem Wetter im Wald.",
+    a: "Ab etwa 8 Jahren. Die Wölflinge sind 8 bis 11 Jahre alt, die Pfadfinder*innen 12 bis 16, Ranger und Rover ab 16. Jede Gruppe trifft sich einmal pro Woche.",
   },
   {
-    q: "Kann mein Kind erstmal schnuppern?",
-    a: "Ja. Schreib uns kurz – in der Regel darfst du zu einer Gruppenstunde kommen und reinschnuppern, bevor ihr euch entscheidet.",
+    q: "Was bringt Pfadfinden meinem Kind?",
+    a: "Kinder finden ihren Platz in einer festen Gruppe, schließen Freundschaften, übernehmen Schritt für Schritt Verantwortung und wachsen an gemeinsamen Abenteuern – begleitet von geschulten Gruppenleiter*innen.",
+  },
+  {
+    q: "Kann mein Kind erst einmal schnuppern?",
+    a: "Ja, gern. Schreib uns kurz, dann kann dein Kind zu einer Gruppenstunde kommen und ausprobieren, ob es ihm gefällt – bevor ihr euch entscheidet.",
   },
   {
     q: "Was kostet die Mitgliedschaft?",
-    a: "64 € pro Jahr an den VCP-Dachverband. Dazu kommen Lagerbeiträge (Winterlager ca. 50 €, Sommerlager ca. 300 €). Bei Bedarf können Beiträge nach Absprache ermäßigt werden.",
+    a: "Der Mitgliedsbeitrag beträgt 64 € im Jahr und geht an den VCP. Für Lager kommen eigene Beiträge dazu: rund 50 € fürs Winterlager und rund 300 € fürs Sommerlager. Wenn das für eure Familie schwierig ist, sprecht uns an – die Beiträge können ermäßigt werden.",
   },
   {
-    q: "Müssen wir christlich sein?",
-    a: "Der VCP hat einen christlichen Hintergrund – offen für Kinder und Jugendliche unabhängig von Konfession oder Herkunft. Willkommen ist, wer mit Respekt und Freude dabei sein möchte.",
+    q: "Muss mein Kind christlich sein?",
+    a: "Nein. Der VCP hat einen christlichen Hintergrund, aber bei uns ist jedes Kind willkommen – unabhängig von Religion oder Herkunft. Wichtig ist uns ein respektvoller und freundlicher Umgang miteinander.",
   },
   {
-    q: "Wer leitet die Gruppen – und ist das sicher?",
-    a: "Ehrenamtliche, geschulte Gruppenleiter*innen und eine Stammesführung. Ausbildung und Kindeswohl sind uns wichtig; im Hintergrund stehen Gau und Verband mit Unterstützung und Präventionsarbeit.",
+    q: "Wer leitet die Gruppen – und ist mein Kind dort sicher?",
+    a: "Die Gruppen werden von ehrenamtlichen Gruppenleiter*innen geleitet, die für diese Aufgabe geschult sind. Alle verpflichten sich verbindlich auf den Verhaltenskodex des VCP zum Schutz von Kindern und Jugendlichen: Wir achten persönliche Grenzen, schreiten bei Grenzverletzungen ein und vertuschen nichts. Unser regionaler Verband (Gau Neuburgund) und der VCP unterstützen uns dabei mit Schulungen und Präventionsarbeit.",
+    link: {
+      href: "https://vcp.de/wp-content/uploads/2024/12/07_Schutz_von_Kindern_und_Jugendlichen.pdf",
+      label: "Verhaltenskodex des VCP lesen (PDF)",
+    },
   },
   {
-    q: "Seid ihr nur im Wald unterwegs?",
-    a: "Nein. Wir zelten und wandern, treffen uns aber auch im Paulusheim und in Selbstversorgerhäusern. Spaß in der Gemeinschaft zählt – indoor und outdoor.",
-  },
-  {
-    q: "Warum Pfadfinden?",
-    a: "Kinder lernen Gemeinschaft, finden ihren Platz in der Gruppe, übernehmen Verantwortung und wachsen an Abenteuern – mit Freunden und geschulten Leitungen.",
+    q: "Seid ihr nur draußen unterwegs?",
+    a: "Nein. Wir zelten und wandern gern, treffen uns aber genauso im Paulusheim oder fahren gemeinsam in Selbstversorgerhäuser. Hauptsache zusammen – drinnen wie draußen.",
   },
 ];
 
@@ -67,19 +74,19 @@ export const stufen = [
   {
     name: "Wölflinge",
     age: "8–11 Jahre",
-    text: "Im Rudel entdecken Mädchen und Jungen spielerisch ihre Welt – inspiriert vom Dschungelbuch.",
+    text: "Im Rudel entdecken Mädchen und Jungen spielerisch die Welt – mit Geschichten aus dem Dschungelbuch, Spielen und viel Zeit draußen.",
     image: "/images/woelflinge.jpg",
   },
   {
     name: "Pfadfinder*innen",
     age: "12–16 Jahre",
-    text: "In der Sippe erleben Jugendliche Gemeinschaft, Abenteuer und erste eigene Verantwortung.",
+    text: "In der Sippe, einer festen Kleingruppe, erleben Jugendliche Gemeinschaft und Abenteuer und übernehmen erste eigene Verantwortung.",
     image: "/images/gemeinschaft.jpg",
   },
   {
     name: "Ranger & Rover",
-    age: "ab 16",
-    text: "Projekte, Fahrten und gesellschaftliches Engagement – und oft der Weg in die Gruppenleitung.",
+    age: "ab 16 Jahren",
+    text: "Eigene Projekte, Fahrten und Engagement für andere. Viele werden in dieser Zeit selbst Gruppenleiter*in.",
     image: "/images/mitmachen.jpg",
   },
 ];

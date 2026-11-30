@@ -15,8 +15,8 @@ export function Vertrauen() {
             Geschult. Ehrenamtlich. Teil von etwas Größerem.
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-sand/85">
-            Unser Stamm wird von engagierten Gruppenleiter*innen getragen – mit Ausbildung und
-            Verantwortung fürs Kindeswohl. Wir gehören zum{" "}
+            Unsere Gruppenleiter*innen engagieren sich ehrenamtlich und sind für ihre Aufgabe
+            geschult – auch beim Thema Kinderschutz. Wir gehören zu unserem regionalen Verband, dem{" "}
             <a
               href="https://www.vcp-gnb.de/"
               target="_blank"
@@ -32,7 +32,7 @@ export function Vertrauen() {
               rel="noreferrer"
               className="font-bold text-gold underline-offset-4 hover:underline"
             >
-              Verband Christlicher Pfadfinder*innen
+              Verband Christlicher Pfadfinder*innen (VCP)
             </a>
             .
           </p>

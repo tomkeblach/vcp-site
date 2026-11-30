@@ -43,8 +43,8 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.55 }}
           >
-            Wir sind die Pfadfinder aus Haßloch – Abenteuer, Gemeinschaft und Natur für Kinder und
-            Jugendliche.
+            Wir sind die Pfadfinder*innen aus Haßloch. Bei uns erleben Kinder und Jugendliche
+            Abenteuer, Gemeinschaft und Natur.
           </motion.p>
           <motion.div
             className="mt-8 flex flex-wrap gap-3"
