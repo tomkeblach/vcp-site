@@ -74,12 +74,12 @@ export const stufen = [
     name: "Pfadfinder*innen",
     age: "12–16 Jahre",
     text: "In der Sippe erleben Jugendliche Gemeinschaft, Abenteuer und erste eigene Verantwortung.",
-    image: "/images/lager.jpg",
+    image: "/images/gemeinschaft.jpg",
   },
   {
     name: "Ranger & Rover",
     age: "ab 16",
     text: "Projekte, Fahrten und gesellschaftliches Engagement – und oft der Weg in die Gruppenleitung.",
-    image: "/images/gemeinschaft.jpg",
+    image: "/images/mitmachen.jpg",
   },
 ];

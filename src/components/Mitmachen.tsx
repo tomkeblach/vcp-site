@@ -20,11 +20,11 @@ export function Mitmachen() {
             an Angeboten im Verband teilnehmen und gehört zur weltweiten Pfadfinder-Bewegung.
           </p>
           <img
-            src="/images/mitmachen.jpg"
-            alt="Pfadfinder*innen gemeinsam draußen"
+            src="/images/reinschnuppern.jpg"
+            alt="Pfadfinder*innen mit Rucksäcken auf dem Weg ins Lager"
             className="mt-8 aspect-[16/10] w-full rounded-2xl object-cover"
           />
-          <p className="mt-2 text-xs text-ink-muted">Foto: VCP</p>
+          <p className="mt-2 text-xs text-ink-muted">Foto: VCP/Benedikt Bahl</p>
         </Reveal>
 
         <Reveal delay={0.1}>
